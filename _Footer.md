@@ -1,5 +1,11 @@
 Progreso del proyecto "AxoloSoftware" (Programa) hasta el momento:
 
+# De que se trata Kuali?
+El proceso de negocio para las cafeterías ha cambiado bastante durante el  año 2020. Antes de la pandemia las cafeterías solían atender a sus clientes de forma presencial y conforme iban llegando al establecimiento, pedían una mesa y tenían que esperar a que se les fuera asignada.
+Con la llegada de la pandemia, este modelo de negocio cambió por completo. Al principio de la pandemia tanto cafeterías como otros negocios no podían abrir al público de forma presencial, de tal modo que los dueños de las cafeterías tuvieron que cambiar la forma en que venden y hacen llegar los productos a sus clientes, algunas cafeterías tuvieron la oportunidad de implementar un sistema de entregas a domicilio propio, pero la mayoría no. Otra gran parte de las cafeterías decidieron utilizar servicios de “Delivery Food” para recibir y entregar pedidos, en general, las cafeterías suelen promocionarse, dar a sus ofertas y menús a través de redes sociales, lo que perjudica el modelo de negocio.
+En la segunda etapa de la pandemia, las cafeterías no pueden operar al 100% de su capacidad. Aunado a ello, se debe observar que la gente está cada vez menos dispuesta a salir y en caso de hacerlo, optan por permanecer el menor tiempo posible, pues estar expuestos por mayor tiempo puede implicar una mayor probabilidad de contagio. Esto llevó a las cafeterías a bajar su producción, afectando directamente a sus ventas.
+Nuestro sistema, KUALI, se encargará de mantener la comunicación entre los compradores con los dueños de cafeterías en la zona de Tláhuac (en esta primera versión). Esto se va a lograr con un sistema de pedidos agendados: el usuario va a indicar la hora a la que llegará el establecimiento y los establecimientos asociados podrán poner a la vista del cliente sus menús. 
+
 Modulo de pago: 90.0%
 Diseño del sitio web: 80.0%
 Index: 95.0%

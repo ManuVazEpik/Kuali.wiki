@@ -1,1 +1,1 @@
-![](https://ibb.co/44BB6v1)
+![](https://i.ibb.co/p4CCtVh/Diagrama-Casos-Uso-Axolosoftware.jpg)

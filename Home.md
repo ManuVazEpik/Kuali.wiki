@@ -1,1 +1,1 @@
-Welcome to the Kuali wiki!
+Bienvenidos a la wiki de Kuali
